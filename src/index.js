@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import ReactDOM from 'react-dom/client';
-import Number from "./Number"
+import Counter from "./Counter"
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 
 
 
-root.render(<Number/>)
+root.render(<Counter/>)
